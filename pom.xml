@@ -7,11 +7,12 @@
     <groupId>com.bootcamp.cucumber</groupId>
     <artifactId>cucumber_project</artifactId>
     <version>1.0</version>
-    <name>New Cucumber project</name>
+    <name>New Cucumber pro
+        ject</name>
 
     <properties>
-        <maven.compiler.source>27</maven.compiler.source>
-        <maven.compiler.target>27</maven.compiler.target>
+        <maven.compiler.source>25</maven.compiler.source>
+        <maven.compiler.target>25</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
